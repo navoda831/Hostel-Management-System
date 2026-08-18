@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register - UniNest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="glass-bg">
+    <div class="border1">
+<div class="logo3">
+    <img src="images\lo.png" class="logo3-size">
+    <h2>University of Vavuniya</h2>
+</div>
+<div class="auth-box2">
+    <h2>Student Registration</h2>
+
+    <form id="registerForm">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="regno" placeholder="Registration Number">
+        <select id="floor" style="width: 100%; padding: 13px; margin-top: 14px; border-radius: 10px; background: rgba(23, 1, 1, 0.25); color: white; border: 1px solid transparent; outline: none;">
+            <option value="" disabled selected>Select Floor</option>
+            <option value="1">1st Floor</option>
+            <option value="2">2nd Floor</option>
+            <option value="3">3rd Floor</option>
+            <option value="4">4th Floor</option>
+        </select>
+        <input type="text" id="room" placeholder="Room Number">
+        <input type="password" id="pass" placeholder="Password">
+        <p class="error" id="regError"></p>
+        <button type="submit">Register</button>
+    </form>
+
+    <p class="switch">
+        Already registered? <a href="index.html">Login</a>
+    </p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
